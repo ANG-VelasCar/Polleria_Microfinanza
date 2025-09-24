@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Micro Créditos Huancay - Servicios Financieros</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="Micro.css">
+  
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">MICRO CRÉDITOS HUANCAY</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="/AngelPortafolioWeb/index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#creditos">Créditos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonios">Historias</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sucursales">Sucursales</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#simulador">Simulador</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero text-center">
+    <div class="container">
+      <h1>Impulsamos tus sueños financieros</h1>
+      <p>En Micro Créditos Huancay creemos en el potencial de cada persona. Ofrecemos soluciones financieras accesibles para hacer realidad tus proyectos.</p>
+      <a href="#creditos" class="btn btn-lg" style="background-color: var(--color-accent); color: var(--color-dark); font-weight: 600;">Conoce nuestros créditos</a>
+    </div>
+  </header>
+
+  <!-- Credit Products Section -->
+  <main id="creditos" class="container my-5">
+    <h2 class="section-title">Productos de Crédito</h2>
+    
+    <div class="table-responsive">
+      <table class="table table-striped table-hover align-middle">
+        <thead>
+          <tr>
+            <th>Producto</th>
+            <th>Monto</th>
+            <th>Plazo</th>
+            <th>Tasa (TEA)</th>
+            <th>Requisitos</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Microcrédito Emprendedor</td>
+            <td>Hasta S/ 20,000</td>
+            <td>6–24 meses</td>
+            <td>28%–42%</td>
+            <td>DNI, RUC, flujo</td>
+            <td><a class="btn btn-outline-success btn-sm" href="#simulador">Simular</a></td>
+          </tr>
+          <tr>
+            <td>Capital de Trabajo</td>
+            <td>Hasta S/ 50,000</td>
+            <td>6–36 meses</td>
+            <td>24%–38%</td>
+            <td>DNI, ventas, garantías</td>
+            <td><a class="btn btn-outline-success btn-sm" href="#simulador">Simular</a></td>
+          </tr>
+          <tr>
+            <td>Mejoras del Negocio</td>
+            <td>Hasta S/ 80,000</td>
+            <td>12–48 meses</td>
+            <td>22%–35%</td>
+            <td>DNI, flujo, fotos</td>
+            <td><a class="btn btn-outline-success btn-sm" href="#simulador">Simular</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <!-- Testimonials Section -->
+  <section id="testimonios" class="testimonials-section">
+    <div class="container">
+      <h2 class="section-title">Historias de Éxito</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%23333'/><circle cx='100' cy='100' r='50' fill='%23FFD700'/><text x='200' y='110' font-family='Arial' font-size='24' fill='white'>María López</text></svg>" alt="Cliente 1" class="testimonial-img">
+            <div class="testimonial-content">
+              <div class="testimonial-text">
+                Gracias al préstamo de Micro Créditos Huancay pude expandir mi negocio de repostería. Ahora tengo dos locales y empleo a 5 personas.
+              </div>
+              <div class="testimonial-author">
+                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'><circle cx='30' cy='30' r='30' fill='%23FFD700'/><circle cx='30' cy='22' r='8' fill='%23000'/><path d='M30,40 C40,40 45,35 45,30 L15,30 C15,35 20,40 30,40 Z' fill='%23000'/></svg>" alt="María López" class="author-avatar">
+                <div class="author-info">
+                  <h4>María López</h4>
+                  <p>Emprendedora - Lima</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%23333'/><circle cx='100' cy='100' r='50' fill='%23FFD700'/><text x='200' y='110' font-family='Arial' font-size='24' fill='white'>Carlos Ruiz</text></svg>" alt="Cliente 2" class="testimonial-img">
+            <div class="testimonial-content">
+              <div class="testimonial-text">
+                Con el crédito educativo pude pagar mi maestría. Hoy trabajo en una empresa multinacional y ayudo a mi familia económicamente.
+              </div>
+              <div class="testimonial-author">
+                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'><circle cx='30' cy='30' r='30' fill='%23FFD700'/><circle cx='30' cy='22' r='8' fill='%23000'/><path d='M30,40 C40,40 45,35 45,30 L15,30 C15,35 20,40 30,40 Z' fill='%23000'/></svg>" alt="Carlos Ruiz" class="author-avatar">
+                <div class="author-info">
+                  <h4>Carlos Ruiz</h4>
+                  <p>Profesional - Arequipa</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%23333'/><circle cx='100' cy='100' r='50' fill='%23FFD700'/><text x='200' y='110' font-family='Arial' font-size='24' fill='white'>Ana Mendoza</text></svg>" alt="Cliente 3" class="testimonial-img">
+            <div class="testimonial-content">
+              <div class="testimonial-text">
+                El préstamo para vivienda nos permitió comprar nuestro primer departamento. Un sueño que parecía imposible ahora es realidad.
+              </div>
+              <div class="testimonial-author">
+                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'><circle cx='30' cy='30' r='30' fill='%23FFD700'/><circle cx='30' cy='22' r='8' fill='%23000'/><path d='M30,40 C40,40 45,35 45,30 L15,30 C15,35 20,40 30,40 Z' fill='%23000'/></svg>" alt="Ana Mendoza" class="author-avatar">
+                <div class="author-info">
+                  <h4>Ana Mendoza</h4>
+                  <p>Familia - Trujillo</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row g-4 mt-3">
+        <div class="col-md-6">
+          <div class="testimonial-card">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%23333'/><circle cx='100' cy='100' r='50' fill='%23FFD700'/><text x='200' y='110' font-family='Arial' font-size='24' fill='white'>Roberto Silva</text></svg>" alt="Cliente 4" class="testimonial-img">
+            <div class="testimonial-content">
+              <div class="testimonial-text">
+                Con el financiamiento pude modernizar mi taller mecánico. Ahora atiendo el doble de clientes y he contratado a dos ayudantes.
+              </div>
+              <div class="testimonial-author">
+                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'><circle cx='30' cy='30' r='30' fill='%23FFD700'/><circle cx='30' cy='22' r='8' fill='%23000'/><path d='M30,40 C40,40 45,35 45,30 L15,30 C15,35 20,40 30,40 Z' fill='%23000'/></svg>" alt="Roberto Silva" class="author-avatar">
+                <div class="author-info">
+                  <h4>Roberto Silva</h4>
+                  <p>Empresario - Chiclayo</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="testimonial-card">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%23333'/><circle cx='100' cy='100' r='50' fill='%23FFD700'/><text x='200' y='110' font-family='Arial' font-size='24' fill='white'>Lucía Fernández</text></svg>" alt="Cliente 5" class="testimonial-img">
+            <div class="testimonial-content">
+              <div class="testimonial-text">
+                El crédito de libre disponibilidad me ayudó en un momento difícil. La atención fue rápida y el proceso muy sencillo.
+              </div>
+              <div class="testimonial-author">
+                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'><circle cx='30' cy='30' r='30' fill='%23FFD700'/><circle cx='30' cy='22' r='8' fill='%23000'/><path d='M30,40 C40,40 45,35 45,30 L15,30 C15,35 20,40 30,40 Z' fill='%23000'/></svg>" alt="Lucía Fernández" class="author-avatar">
+                <div class="author-info">
+                  <h4>Lucía Fernández</h4>
+                  <p>Cliente - Piura</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section id="sucursales" class="map-section">
+    <div class="container">
+      <h2 class="section-title">Nuestras Sucursales</h2>
+      <div class="map-container">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='400' viewBox='0 0 800 400'><rect width='800' height='400' fill='%23222'/><path d='M100,200 Q200,150 300,200 T500,200 Q600,250 700,200' stroke='%23FFD700' stroke-width='2' fill='none'/><text x='100' y='190' font-family='Arial' font-size='16' fill='%23FFD700'>Lima</text><text x='300' y='190' font-family='Arial' font-size='16' fill='%23FFD700'>Arequipa</text><text x='500' y='240' font-family='Arial' font-size='16' fill='%23FFD700'>Trujillo</text><text x='700' y='190' font-family='Arial' font-size='16' fill='%23FFD700'>Chiclayo</text></svg>" alt="Mapa del Perú" class="map-image">
+        
+        <!-- Marcadores de sucursales -->
+        <div class="branch-marker" style="top: 40%; left: 15%;" data-branch="lima"></div>
+        <div class="branch-marker" style="top: 45%; left: 40%;" data-branch="arequipa"></div>
+        <div class="branch-marker" style="top: 35%; left: 30%;" data-branch="trujillo"></div>
+        <div class="branch-marker" style="top: 30%; left: 25%;" data-branch="chiclayo"></div>
+        <div class="branch-marker" style="top: 50%; left: 35%;" data-branch="piura"></div>
+        <div class="branch-marker" style="top: 60%; left: 45%;" data-branch="cusco"></div>
+        
+        <!-- Información de sucursales -->
+        <div class="branch-info" id="lima-info">
+          <h4>Sucursal Lima</h4>
+          <p>Av. Javier Prado 1234, San Isidro</p>
+          <p>Tel: (01) 123-4567</p>
+          <p>Horario: L-V 9:00-18:00</p>
+        </div>
+        <div class="branch-info" id="arequipa-info">
+          <h4>Sucursal Arequipa</h4>
+          <p>Calle Mercaderes 567, Centro</p>
+          <p>Tel: (054) 987-654</p>
+          <p>Horario: L-V 9:00-17:00</p>
+        </div>
+        <div class="branch-info" id="trujillo-info">
+          <h4>Sucursal Trujillo</h4>
+          <p>Jr. Pizarro 890, Centro Histórico</p>
+          <p>Tel: (044) 555-1234</p>
+          <p>Horario: L-V 9:00-17:30</p>
+        </div>
+        <div class="branch-info" id="chiclayo-info">
+          <h4>Sucursal Chiclayo</h4>
+          <p>Av. Balta 456, Centro</p>
+          <p>Tel: (074) 333-7890</p>
+          <p>Horario: L-V 8:30-17:00</p>
+        </div>
+        <div class="branch-info" id="piura-info">
+          <h4>Sucursal Piura</h4>
+          <p>Av. Grau 321, Centro</p>
+          <p>Tel: (073) 222-4567</p>
+          <p>Horario: L-V 9:00-17:00</p>
+        </div>
+        <div class="branch-info" id="cusco-info">
+          <h4>Sucursal Cusco</h4>
+          <p>Plaza de Armas 234, Centro</p>
+          <p>Tel: (084) 777-8901</p>
+          <p>Horario: L-V 9:00-17:00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Infographic -->
+  <section id="servicios" class="services-section">
+    <div class="container">
+      <h2 class="section-title">Nuestros Servicios</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="service-card" data-service="creditos-personales">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'><rect x='10' y='20' width='60' height='40' rx='5' fill='%23FFD700'/><rect x='20' y='30' width='40' height='20' fill='%23000'/><circle cx='40' cy='40' r='8' fill='%23FFD700'/></svg>" alt="Créditos Personales" class="service-icon">
+            <h3>Créditos Personales</h3>
+            <p>Financiamiento para tus proyectos personales con tasas competitivas y plazos flexibles.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="service-card" data-service="creditos-empresariales">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'><path d='M40,10 L70,30 L70,60 L10,60 L10,30 Z' fill='%23FFD700'/><rect x='20' y='35' width='40' height='20' fill='%23000'/><circle cx='40' cy='45' r='5' fill='%23FFD700'/></svg>" alt="Créditos Empresariales" class="service-icon">
+            <h3>Créditos Empresariales</h3>
+            <p>Capital de trabajo e inversión para hacer crecer tu negocio con asesoría especializada.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="service-card" data-service="ahorro-inversion">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'><path d='M40,10 C55,10 70,20 70,40 C70,60 40,70 40,70 C40,70 10,60 10,40 C10,20 25,10 40,10 Z' fill='%23FFD700'/><circle cx='40' cy='40' r='15' fill='%23000'/><path d='M35,35 L45,35 L45,45 L35,45 Z' fill='%23FFD700'/></svg>" alt="Ahorro e Inversión" class="service-icon">
+            <h3>Ahorro e Inversión</h3>
+            <p>Diversas opciones para hacer crecer tus ahorros con seguridad y rentabilidad.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="service-card" data-service="seguros">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'><path d='M40,10 L70,30 L40,50 L10,30 Z' fill='%23FFD700'/><circle cx='40' cy='35' r='10' fill='%23000'/><path d='M35,32 L40,37 L45,32' stroke='%23FFD700' stroke-width='3' fill='none'/></svg>" alt="Seguros" class="service-icon">
+            <h3>Seguros</h3>
+            <p>Protege lo que más importa con nuestras pólizas de vida, salud y patrimoniales.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Simulator Section -->
+  <section id="simulador" class="simulator-section">
+    <div class="container">
+      <h2 class="section-title">Simulador de Crédito</h2>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <h3 class="h4">Simulador (cuota fija)</h3>
+          <form id="formSim" class="row gy-3">
+            <div class="col-12">
+              <label class="form-label">Monto (S/)</label>
+              <input id="monto" type="number" class="form-control" placeholder="10000" required />
+            </div>
+            <div class="col-12">
+              <label class="form-label">Tasa anual (TEA %)</label>
+              <input id="tasa" type="number" step="0.01" class="form-control" placeholder="30" required />
+            </div>
+            <div class="col-12">
+              <label class="form-label">Plazo (meses)</label>
+              <input id="meses" type="number" class="form-control" placeholder="24" required />
+            </div>
+            <div class="col-12 d-grid">
+              <button class="btn btn-success" type="submit">Calcular</button>
+            </div>
+          </form>
+        </div>
+        <div class="col-lg-6">
+          <div class="card shadow-sm h-100">
+            <div class="card-body d-flex flex-column justify-content-center">
+              <h3 class="h5">Resultado</h3>
+              <p class="mb-1">Cuota mensual aproximada:</p>
+              <p id="cuota" class="display-6 fw-bold" style="color: var(--color-accent);">S/ 0.00</p>
+              <small class="text-muted">* Cálculo referencial (sistema francés).</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Micro Créditos Huancay</h3>
+          <p>Más de 15 años impulsando el desarrollo económico de familias y empresas peruanas.</p>
+          <div class="social-icons">
+            <a href="#" class="social-icon">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'><path d='M10,0 C4.5,0 0,4.5 0,10 C0,15.5 4.5,20 10,20 C15.5,20 20,15.5 20,10 C20,4.5 15.5,0 10,0 Z M8,15 L8,10 L6,10 L6,8 L8,8 L8,6 C8,4.5 9,3 11,3 L13,3 L13,5 L12,5 C11.5,5 11,5.5 11,6 L11,8 L13,8 L12.5,10 L11,10 L11,15 L8,15 Z' fill='white'/></svg>" alt="Facebook" width="20">
+            </a>
+            <a href="#" class="social-icon">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'><path d='M10,0 C4.5,0 0,4.5 0,10 C0,15.5 4.5,20 10,20 C15.5,20 20,15.5 20,10 C20,4.5 15.5,0 10,0 Z M15,7 C14.5,7.5 13.5,7.5 13,8 C13.5,12.5 10,14 7,12 C7.5,11.5 8,11 8,10.5 C6.5,10 5.5,9 5,7.5 C5.5,8 6.5,8.5 7.5,8.5 C6.5,7.5 6,6 6.5,4.5 C7.5,5.5 9,6 10.5,6 C11.5,5 12.5,4.5 13.5,4.5 C13.5,6 13,7 12,8 C13,8 14,7.5 15,7 Z' fill='white'/></svg>" alt="Twitter" width="20">
+            </a>
+            <a href="#" class="social-icon">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'><path d='M10,0 C4.5,0 0,4.5 0,10 C0,15.5 4.5,20 10,20 C15.5,20 20,15.5 20,10 C20,4.5 15.5,0 10,0 Z M13,6 C12.5,6.5 11.5,6.5 11,7 C11.5,10 9,11 7,10 C7.5,9.5 8,9 8,8.5 C7,8 6,7 5.5,6 C6,6.5 7,7 8,7 C7,6 6.5,5 7,4 C8,5 9.5,5.5 11,5.5 C12,4.5 13,4 14,4 C14,5 13.5,6 12.5,7 C13.5,7 14.5,6.5 15.5,6 Z' fill='white'/></svg>" alt="Instagram" width="20">
+            </a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3>Enlaces Rápidos</h3>
+          <ul class="footer-links">
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#creditos">Créditos</a></li>
+            <li><a href="#testimonios">Historias de Éxito</a></li>
+            <li><a href="#sucursales">Sucursales</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#simulador">Simulador</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Contacto</h3>
+          <ul class="contact-info">
+            <li>
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'><path d='M10,0 C4.5,0 0,4.5 0,10 C0,15.5 4.5,20 10,20 C15.5,20 20,15.5 20,10 C20,4.5 15.5,0 10,0 Z M15,13.5 C14.5,14 13.5,14 13,13.5 L11,11.5 C10.5,11 10.5,10 11,9.5 L13,7.5 C13.5,7 14.5,7 15,7.5 C15.5,8 15.5,9 15,9.5 L13,11.5 L15,13.5 Z M7,13.5 C6.5,14 5.5,14 5,13.5 C4.5,13 4.5,12 5,11.5 L7,9.5 L5,7.5 C4.5,7 4.5,6 5,5.5 C5.5,5 6.5,5 7,5.5 L9,7.5 C9.5,8 9.5,9 9,9.5 L7,11.5 L7,13.5 Z' fill='%23FFD700'/></svg>" alt="Teléfono" width="20">
+              Central: (01) 234-5678
+            </li>
+            <li>
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'><path d='M10,0 C4.5,0 0,4.5 0,10 C0,15.5 4.5,20 10,20 C15.5,20 20,15.5 20,10 C20,4.5 15.5,0 10,0 Z M15,6 L12,6 L12,5 C12,4.5 11.5,4 11,4 L9,4 C8.5,4 8,4.5 8,5 L8,6 L5,6 C4.5,6 4,6.5 4,7 L4,15 C4,15.5 4.5,16 5,16 L15,16 C15.5,16 16,15.5 16,15 L16,7 C16,6.5 15.5,6 15,6 Z M10,13 C8.5,13 7,11.5 7,10 C7,8.5 8.5,7 10,7 C11.5,7 13,8.5 13,10 C13,11.5 11.5,13 10,13 Z M9,5 L11,5 L11,6 L9,6 L9,5 Z' fill='%23FFD700'/></svg>" alt="Email" width="20">
+              info@microcreditoshuancay.com
+            </li>
+            <li>
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'><path d='M10,0 C4.5,0 0,4.5 0,10 C0,15.5 4.5,20 10,20 C15.5,20 20,15.5 20,10 C20,4.5 15.5,0 10,0 Z M10,18 C5.5,18 2,14.5 2,10 C2,5.5 5.5,2 10,2 C14.5,2 18,5.5 18,10 C18,14.5 14.5,18 10,18 Z M11,5 L9,5 L9,10 L13,10 L13,8 L11,8 L11,5 Z' fill='%23FFD700'/></svg>" alt="Horario" width="20">
+              Lunes a Viernes: 9:00 - 18:00
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Micro Créditos Huancay. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="Micro.js">
+    
+  </script>
+</body>
+</html>

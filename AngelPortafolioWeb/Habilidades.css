@@ -1,0 +1,58 @@
+body {
+            background-color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding-top: 76px; /* Para evitar que el contenido quede detrás de la navbar fija */
+        }
+        .navbar {
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .header-section {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            padding: 3rem 0;
+            margin-bottom: 2rem;
+            border-radius: 0 0 10px 10px;
+        }
+        .section-title {
+            border-left: 4px solid #6a11cb;
+            padding-left: 15px;
+            margin: 2rem 0 1.5rem;
+        }
+        .skill-card {
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        .skill-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #6a11cb;
+        }
+        .divider {
+            height: 2px;
+            background: linear-gradient(to right, transparent, #6a11cb, transparent);
+            margin: 2rem 0;
+        }
+        .tagline {
+            font-style: italic;
+            color: #6c757d;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .nav-link {
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .nav-link:hover {
+            color: #6a11cb !important;
+        }
+        .navbar-brand {
+            font-weight: 700;
+        }
